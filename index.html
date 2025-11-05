@@ -22,18 +22,22 @@ xl lap
 <body>
     <div class=" text-grey-300 min-h-screen ">
 
-        <nav class="bg-black h-12 text-white flex justify-between flex-grow items-center px-12">
+        <nav class="bg-black  text-white flex justify-between  items-center px-4 sm:px-8 h-12">
             <h1 class="text-white py-3 hover:text-gray-200 text-base hover:underline cursor-pointer "> <i
                     class="fa-solid fa-globe "></i> IN |
                 English</h1>
 
-            <div class="flex  items-center  gap-2">
-                <ul class="flex gap-4 items-center ">
-                    <li class="hover:text-white cursor-pointer"><i class="fa-regular fa-truck"></i></li>
-                    <li class="hover:text-white text-md cursor-pointer underline underline-offset-1">Enter postal code</li>
-                    <li class="hover:text-white cursor-pointer"><i class="fa-solid fa-store"></i></li>
-                    <li class="hover:text-white cursor-pointer hover:underline">select store</li>
-                </ul>
+            <ul class="hidden sm:flex gap-3 text-sm items-center">
+                <li class="cursor-pointer"><i class="fa-regular fa-truck"></i></li>
+                <li class="cursor-pointer underline underline-offset-1">Enter postal code</li>
+                <li class="cursor-pointer"><i class="fa-solid fa-store"></i></li>
+                <li class="cursor-pointer hover:underline">Select store</li>
+            </ul>
+
+            <!-- Mobile menu icon -->
+            <button class="sm:hidden text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
         </nav>
 
@@ -42,15 +46,15 @@ xl lap
             <img src="ikea.svg">
 
             <!-- ithan first child div absolute mention cheiyendath -->
-            <form class=" flex justify-between w-[590px]  px-4 py-3  rounded-full  bg-gray-200 ">
+            <form class=" hidden md:flex  justify-between sm:w-[590px]  px-4 py-2 rounded-full bg-gray-200 text-black">
 
-                <div class="flex gap-2  ">
-                    <h3><i class="fa-solid fa-magnifying-glass "></i></h3>
-                    <input type="text" placeholder="  what are you looking for ?  " class="w-70 ">
+                <div class="flex gap-2 w-full ">
+                    <i class="fa-solid fa-magnifying-glass "></i>
+                    <input type="text" placeholder="what are you looking for?" class="w-full border-none outline-none ">
 
                 </div>
-
-                <h3><i class="fa-regular fa-camera"></i></h3>
+                <button class=" hidden md:flex"> <i class="fa-regular fa-camera"></i>
+                </button>
 
             </form>
 
@@ -66,7 +70,9 @@ xl lap
 
 
         </div>
-        <div class=" hidden lg:flex gap-9  px-8 py-9 ml-7 font-medium text-stone-500 text-base">
+
+
+        <div class=" hidden lg:flex flex-wrap gap-9  px-8 py-9 ml-7 font-medium text-stone-500 text-base">
             <span class="hover cursor-pointer hover:text-black"> <i class="fa-solid fa-basket-shopping"></i> Shop
                 products</span>
             <span class="hover cursor-pointer hover:text-black"> <i class="fa-regular fa-house"></i> shop by
@@ -80,7 +86,7 @@ xl lap
         </div>
         <hr>
 
-        <div class="  px-2 h-50   flex justify-center items-center  gap-10">
+        <div class=" flex flex-wrap px-2 h-50 justify-center items-center  gap-10">
 
             <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
                 <img src="storage.jpeg" alt="image" class="w-full h-full object-cover">
@@ -110,17 +116,11 @@ xl lap
                 <img src="dec.jpeg" alt="image" class="w-full h-full object-cover">
             </span>
 
-            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
-                <img src="desk.jpeg" alt="image" class="w-full h-full object-cover">
-            </span>
-
-            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
-                <img src="cooker.jpeg" alt="image" class="w-full h-full object-cover">
-            </span>
+        
 
         </div>
 
-        <hr> <br> <br><br>
+        <hr class="hidden lg:flex "> 
 
         <div class="px-2 h-40 hidden lg:flex justify-left flex-grow  gap-10">
 
