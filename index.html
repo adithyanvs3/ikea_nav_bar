@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+    <title> adhi-nav-bar</title>
+</head>
+
+<!-- sm phone
+md tablet
+lg ipad
+xl lap
+2xl desktop -->
+
+<body>
+    <div class=" text-grey-300 min-h-screen ">
+
+        <nav class="bg-black h-12 text-white flex justify-between flex-grow items-center px-12">
+            <h1 class="text-white py-3 hover:text-gray-200 text-base hover:underline cursor-pointer "> <i
+                    class="fa-solid fa-globe "></i> IN |
+                English</h1>
+
+            <div class="flex  items-center  gap-2">
+                <ul class="flex gap-4 items-center ">
+                    <li class="hover:text-white cursor-pointer"><i class="fa-regular fa-truck"></i></li>
+                    <li class="hover:text-white text-md cursor-pointer underline underline-offset-1">Enter postal code</li>
+                    <li class="hover:text-white cursor-pointer"><i class="fa-solid fa-store"></i></li>
+                    <li class="hover:text-white cursor-pointer hover:underline">select store</li>
+                </ul>
+
+        </nav>
+
+        <!-- ithan parent div relative -->
+        <div class="mt-5 ml-12 flex items-center flex-grow gap-14  relative ">
+            <img src="ikea.svg">
+
+            <!-- ithan first child div absolute mention cheiyendath -->
+            <form class=" flex justify-between w-[590px]  px-4 py-3  rounded-full  bg-gray-200 ">
+
+                <div class="flex gap-2  ">
+                    <h3><i class="fa-solid fa-magnifying-glass "></i></h3>
+                    <input type="text" placeholder="  what are you looking for ?  " class="w-70 ">
+
+                </div>
+
+                <h3><i class="fa-regular fa-camera"></i></h3>
+
+            </form>
+
+            <!-- ithan second child div right ilot neekanda div child div -->
+            <div class="justify-end flex lg:gap-6 gap-2 flex-grow pr-11 ">
+                <i class="fa-regular fa-user"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-bag-shopping"></i>
+
+
+            </div>
+
+
+
+        </div>
+        <div class=" hidden lg:flex gap-9  px-8 py-9 ml-7 font-medium text-stone-500 text-base">
+            <span class="hover cursor-pointer hover:text-black"> <i class="fa-solid fa-basket-shopping"></i> Shop
+                products</span>
+            <span class="hover cursor-pointer hover:text-black"> <i class="fa-regular fa-house"></i> shop by
+                rooms</span>
+            <span class="hover cursor-pointer hover:text-black">Offers</span>
+            <span class="hover cursor-pointer hover:text-black">New at ikea</span>
+            <span class="hover cursor-pointer hover:text-black">New at IKEA</span>
+            <span class="hover cursor-pointer hover:text-black">Customer Service</span>
+            <span class="hover cursor-pointer hover:text-black">Tips,ideas center</span>
+            <span class="hover cursor-pointer hover:text-black">More</span>
+        </div>
+        <hr>
+
+        <div class="  px-2 h-50   flex justify-center items-center  gap-10">
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="storage.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="sofa.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="bed.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="tables.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="vara.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="chair.jpg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="dec.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="desk.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-32 h-32 overflow-hidden rounded-lg hover cursor-move cursor-pointer">
+                <img src="cooker.jpeg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+        </div>
+
+        <hr> <br> <br><br>
+
+        <div class="px-2 h-40 hidden lg:flex justify-left flex-grow  gap-10">
+
+            <span class="inline-block w-120 h-92 overflow-hidden  hover cursor-move cursor-pointer">
+                <img src="tree.jpg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-92 h-92 overflow-hidden  hover cursor-move cursor-pointer">
+                <img src="land.jpg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+            <span class="inline-block w-82 h-92 overflow-hidden  hover cursor-move cursor-pointer">
+                <img src="land2.jpg" alt="image" class="w-full h-full object-cover">
+            </span>
+
+        </div>
+
+
+
+
+    </div>
+</body>
+
+</html>
