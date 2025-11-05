@@ -1,5 +1,7 @@
 # 🧭 IKEA Navigation-Bar Project
 
+[live@](https://vsikeanavbar.netlify.app/)
+
 This project is a **responsive navigation bar layout** created using **HTML**, **Tailwind CSS**, and **Font Awesome** icons.  
 It also includes an image gallery section that mimics a modern e-commerce layout (inspired by IKEA-style design).
 
